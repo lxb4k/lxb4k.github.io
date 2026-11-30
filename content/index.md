@@ -451,75 +451,75 @@ title: ФизТех | ПИ
 <div id="sched-262-a" class="schedule-block active">
   <div class="day-column" data-d="0">
     <div class="day-header">Пн</div>
-    <div class="lesson-card lk" data-start="690" data-end="780">
-      <div class="lesson-time">11:30–13:00 <span class="lesson-type lk">ЛК</span></div>
+    <div class="lesson-card lk" data-start="650" data-end="710">
+      <div class="lesson-time">10:50–11:50 <span class="lesson-type lk">ЛК</span></div>
       <div class="lesson-name">История России</div>
       <div class="lesson-meta"><span class="lesson-room">323А</span><span class="lesson-teacher">Манаев А.Ю.</span></div>
     </div>
-    <div class="lesson-card lk" data-start="800" data-end="890">
-      <div class="lesson-time">13:20–14:50 <span class="lesson-type lk">ЛК</span></div>
+    <div class="lesson-card lk" data-start="720" data-end="780">
+      <div class="lesson-time">12:00–13:00 <span class="lesson-type lk">ЛК</span></div>
       <div class="lesson-name">Русский язык как государственный</div>
       <div class="lesson-meta"><span class="lesson-room">323А</span><span class="lesson-teacher">Прадид О.Ю.</span></div>
     </div>
   </div>
   <div class="day-column" data-d="1">
     <div class="day-header">Вт</div>
-    <div class="lesson-card pz" data-start="480" data-end="570">
-      <div class="lesson-time">08:00–09:30 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="510" data-end="570">
+      <div class="lesson-time">08:30–09:30 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Проектная деятельность</div>
       <div class="lesson-meta"><span class="lesson-room">315А</span><span class="lesson-teacher">Нестеренко Н.А.</span></div>
     </div>
-    <div class="lesson-card lk" data-start="590" data-end="680">
-      <div class="lesson-time">09:50–11:20 <span class="lesson-type lk">ЛК</span></div>
+    <div class="lesson-card lk" data-start="580" data-end="640">
+      <div class="lesson-time">09:40–10:40 <span class="lesson-type lk">ЛК</span></div>
       <div class="lesson-name">Алгоритмизация и программирование</div>
       <div class="lesson-meta"><span class="lesson-room">302А</span><span class="lesson-teacher">Чабанов В.В.</span></div>
     </div>
-    <div class="lesson-card lk" data-start="690" data-end="780">
-      <div class="lesson-time">11:30–13:00 <span class="lesson-type lk">ЛК</span></div>
+    <div class="lesson-card lk" data-start="650" data-end="710">
+      <div class="lesson-time">10:50–11:50 <span class="lesson-type lk">ЛК</span></div>
       <div class="lesson-name">Высшая математика</div>
       <div class="lesson-meta"><span class="lesson-room">323А</span><span class="lesson-teacher">Смирнова С.И.</span></div>
     </div>
   </div>
   <div class="day-column" data-d="2">
     <div class="day-header">Ср</div>
-    <div class="lesson-card pz" data-start="480" data-end="570">
-      <div class="lesson-time">08:00–09:30 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="510" data-end="570">
+      <div class="lesson-time">08:30–09:30 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Иностранный язык</div>
       <div class="lesson-meta"><span class="lesson-room">531Б</span><span class="lesson-teacher">Мельниченко Т.В.</span></div>
     </div>
-    <div class="lesson-card pz" data-start="590" data-end="680">
-      <div class="lesson-time">09:50–11:20 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="580" data-end="640">
+      <div class="lesson-time">09:40–10:40 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Высшая математика</div>
       <div class="lesson-meta"><span class="lesson-room">211А</span><span class="lesson-teacher">Смирнова С.И.</span></div>
     </div>
-    <div class="lesson-card pz" data-start="690" data-end="780">
-      <div class="lesson-time">11:30–13:00 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="650" data-end="710">
+      <div class="lesson-time">10:50–11:50 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">История России</div>
       <div class="lesson-meta"><span class="lesson-room">302В</span><span class="lesson-teacher">Манаев А.Ю.</span></div>
     </div>
   </div>
   <div class="day-column" data-d="3">
     <div class="day-header">Чт</div>
-    <div class="lesson-card pz" data-start="590" data-end="680">
-      <div class="lesson-time">09:50–11:20 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="580" data-end="640">
+      <div class="lesson-time">09:40–10:40 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Физическая культура</div>
       <div class="lesson-meta"><span class="lesson-room">спортзал</span><span class="lesson-teacher">Мищенко С.Г.</span></div>
     </div>
-    <div class="lesson-card pz cancelled" data-start="690" data-end="780" aria-label="Русский язык как государственный — не проводится">
-      <div class="lesson-time">11:30–13:00 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz cancelled" data-start="650" data-end="710" aria-label="Русский язык как государственный — не проводится">
+      <div class="lesson-time">10:50–11:50 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Русский язык как государственный</div>
       <div class="lesson-meta"><span class="lesson-room">412В</span><span class="lesson-teacher">Прадид О.Ю.</span></div>
     </div>
   </div>
   <div class="day-column" data-d="4">
     <div class="day-header">Пт</div>
-    <div class="lesson-card pz" data-start="900" data-end="990">
-      <div class="lesson-time">15:00–16:30 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="800" data-end="860">
+      <div class="lesson-time">13:20–14:20 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Алгоритмизация и программирование</div>
       <div class="lesson-meta"><span class="lesson-room">117А</span><span class="lesson-teacher">Чабанов В.В.</span></div>
     </div>
-    <div class="lesson-card pz" data-start="1000" data-end="1090">
-      <div class="lesson-time">16:40–18:10 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="870" data-end="930">
+      <div class="lesson-time">14:30–15:30 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Информатика и основы программирования</div>
       <div class="lesson-meta"><span class="lesson-room">119А</span><span class="lesson-teacher">ас.Абдурахманова Ф.Э.</span></div>
     </div>
@@ -534,78 +534,78 @@ title: ФизТех | ПИ
 <div id="sched-262-b" class="schedule-block">
   <div class="day-column" data-d="0">
     <div class="day-header">Пн</div>
-    <div class="lesson-card lk" data-start="690" data-end="780">
-      <div class="lesson-time">11:30–13:00 <span class="lesson-type lk">ЛК</span></div>
+    <div class="lesson-card lk" data-start="650" data-end="710">
+      <div class="lesson-time">10:50–11:50 <span class="lesson-type lk">ЛК</span></div>
       <div class="lesson-name">История России</div>
       <div class="lesson-meta"><span class="lesson-room">323А</span><span class="lesson-teacher">Манаев А.Ю.</span></div>
     </div>
-    <div class="lesson-card lk" data-start="800" data-end="890">
-      <div class="lesson-time">13:20–14:50 <span class="lesson-type lk">ЛК</span></div>
+    <div class="lesson-card lk" data-start="720" data-end="780">
+      <div class="lesson-time">12:00–13:00 <span class="lesson-type lk">ЛК</span></div>
       <div class="lesson-name">Информатика и основы программирования</div>
       <div class="lesson-meta"><span class="lesson-room">323А</span><span class="lesson-teacher">Брецько М.В.</span></div>
     </div>
-    <div class="lesson-card lk cancelled" data-start="900" data-end="990" aria-label="Структуры и алгоритмы обработки данных — не проводится">
-      <div class="lesson-time">15:00–16:30 <span class="lesson-type lk">ЛК</span></div>
+    <div class="lesson-card lk cancelled" data-start="800" data-end="860" aria-label="Структуры и алгоритмы обработки данных — не проводится">
+      <div class="lesson-time">13:20–14:20 <span class="lesson-type lk">ЛК</span></div>
       <div class="lesson-name">Структуры и алгоритмы обработки данных</div>
       <div class="lesson-meta"><span class="lesson-room">323А</span><span class="lesson-teacher">Горская И.Ю.</span></div>
     </div>
   </div>
   <div class="day-column" data-d="1">
     <div class="day-header">Вт</div>
-    <div class="lesson-card lk" data-start="590" data-end="680">
-      <div class="lesson-time">09:50–11:20 <span class="lesson-type lk">ЛК</span></div>
+    <div class="lesson-card lk" data-start="580" data-end="640">
+      <div class="lesson-time">09:40–10:40 <span class="lesson-type lk">ЛК</span></div>
       <div class="lesson-name">Алгоритмизация и программирование</div>
       <div class="lesson-meta"><span class="lesson-room">302А</span><span class="lesson-teacher">Чабанов В.В.</span></div>
     </div>
-    <div class="lesson-card lk" data-start="690" data-end="780">
-      <div class="lesson-time">11:30–13:00 <span class="lesson-type lk">ЛК</span></div>
+    <div class="lesson-card lk" data-start="650" data-end="710">
+      <div class="lesson-time">10:50–11:50 <span class="lesson-type lk">ЛК</span></div>
       <div class="lesson-name">Высшая математика</div>
       <div class="lesson-meta"><span class="lesson-room">323А</span><span class="lesson-teacher">Смирнова С.И.</span></div>
     </div>
   </div>
   <div class="day-column" data-d="2">
     <div class="day-header">Ср</div>
-    <div class="lesson-card pz" data-start="480" data-end="570">
-      <div class="lesson-time">08:00–09:30 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="510" data-end="570">
+      <div class="lesson-time">08:30–09:30 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Иностранный язык</div>
       <div class="lesson-meta"><span class="lesson-room">525Б</span><span class="lesson-teacher">Мельниченко Т.В.</span></div>
     </div>
-    <div class="lesson-card pz" data-start="590" data-end="680">
-      <div class="lesson-time">09:50–11:20 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="580" data-end="640">
+      <div class="lesson-time">09:40–10:40 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Высшая математика</div>
       <div class="lesson-meta"><span class="lesson-room">211А</span><span class="lesson-teacher">Смирнова С.И.</span></div>
     </div>
-    <div class="lesson-card pz" data-start="690" data-end="780">
-      <div class="lesson-time">11:30–13:00 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="650" data-end="710">
+      <div class="lesson-time">10:50–11:50 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">История России</div>
       <div class="lesson-meta"><span class="lesson-room">302В</span><span class="lesson-teacher">Манаев А.Ю.</span></div>
     </div>
   </div>
   <div class="day-column" data-d="3">
     <div class="day-header">Чт</div>
-    <div class="lesson-card pz" data-start="590" data-end="680">
-      <div class="lesson-time">09:50–11:20 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="580" data-end="640">
+      <div class="lesson-time">09:40–10:40 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Физическая культура</div>
       <div class="lesson-meta"><span class="lesson-room">спортзал</span><span class="lesson-teacher">Мищенко С.Г.</span></div>
     </div>
   </div>
   <div class="day-column" data-d="4">
     <div class="day-header">Пт</div>
-    <div class="lesson-card pz" data-start="900" data-end="990">
-      <div class="lesson-time">15:00–16:30 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="800" data-end="860">
+      <div class="lesson-time">13:20–14:20 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Алгоритмизация и программирование</div>
       <div class="lesson-meta"><span class="lesson-room">117А</span><span class="lesson-teacher">Чабанов В.В.</span></div>
     </div>
-    <div class="lesson-card pz" data-start="1000" data-end="1090">
-      <div class="lesson-time">16:40–18:10 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="870" data-end="930">
+      <div class="lesson-time">14:30–15:30 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Информатика и основы программирования</div>
       <div class="lesson-meta"><span class="lesson-room">119А</span><span class="lesson-teacher">ас.Абдурахманова Ф.Э.</span></div>
     </div>
   </div>
   <div class="day-column" data-d="5">
     <div class="day-header">Сб</div>
-    <div class="lesson-card pz" data-start="800" data-end="890">
-      <div class="lesson-time">13:20–14:50 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="720" data-end="780">
+      <div class="lesson-time">12:00–13:00 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Структуры и алгоритмы обработки данных</div>
       <div class="lesson-meta"><span class="lesson-room">308А</span><span class="lesson-teacher">Горская И.Ю.</span></div>
     </div>
@@ -616,85 +616,85 @@ title: ФизТех | ПИ
 <div id="sched-261-a" class="schedule-block">
   <div class="day-column" data-d="0">
     <div class="day-header">Пн</div>
-    <div class="lesson-card lk" data-start="690" data-end="780">
-      <div class="lesson-time">11:30–13:00 <span class="lesson-type lk">ЛК</span></div>
+    <div class="lesson-card lk" data-start="650" data-end="710">
+      <div class="lesson-time">10:50–11:50 <span class="lesson-type lk">ЛК</span></div>
       <div class="lesson-name">История России</div>
       <div class="lesson-meta"><span class="lesson-room">323А</span><span class="lesson-teacher">Манаев А.Ю.</span></div>
     </div>
-    <div class="lesson-card lk" data-start="800" data-end="890">
-      <div class="lesson-time">13:20–14:50 <span class="lesson-type lk">ЛК</span></div>
+    <div class="lesson-card lk" data-start="720" data-end="780">
+      <div class="lesson-time">12:00–13:00 <span class="lesson-type lk">ЛК</span></div>
       <div class="lesson-name">Русский язык как государственный</div>
       <div class="lesson-meta"><span class="lesson-room">323А</span><span class="lesson-teacher">Прадид О.Ю.</span></div>
     </div>
-    <div class="lesson-card pz" data-start="900" data-end="990">
-      <div class="lesson-time">15:00–16:30 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="800" data-end="860">
+      <div class="lesson-time">13:20–14:20 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Русский язык как государственный</div>
       <div class="lesson-meta"><span class="lesson-room">411В</span><span class="lesson-teacher">Прадид О.Ю.</span></div>
     </div>
-    <div class="lesson-card pz" data-subgroup="2" data-start="1000" data-end="1090">
-      <div class="lesson-time">16:40–18:10 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-subgroup="2" data-start="870" data-end="930">
+      <div class="lesson-time">14:30–15:30 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Иностранный язык (п/гр 2)</div>
       <div class="lesson-meta"><span class="lesson-room">531Б</span><span class="lesson-teacher">Мельниченко Т.В.</span></div>
     </div>
   </div>
   <div class="day-column" data-d="1">
     <div class="day-header">Вт</div>
-    <div class="lesson-card lk" data-start="590" data-end="680">
-      <div class="lesson-time">09:50–11:20 <span class="lesson-type lk">ЛК</span></div>
+    <div class="lesson-card lk" data-start="580" data-end="640">
+      <div class="lesson-time">09:40–10:40 <span class="lesson-type lk">ЛК</span></div>
       <div class="lesson-name">Алгоритмизация и программирование</div>
       <div class="lesson-meta"><span class="lesson-room">302А</span><span class="lesson-teacher">Чабанов В.В.</span></div>
     </div>
-    <div class="lesson-card lk" data-start="690" data-end="780">
-      <div class="lesson-time">11:30–13:00 <span class="lesson-type lk">ЛК</span></div>
+    <div class="lesson-card lk" data-start="650" data-end="710">
+      <div class="lesson-time">10:50–11:50 <span class="lesson-type lk">ЛК</span></div>
       <div class="lesson-name">Высшая математика</div>
       <div class="lesson-meta"><span class="lesson-room">323А</span><span class="lesson-teacher">Смирнова С.И.</span></div>
     </div>
   </div>
   <div class="day-column" data-d="2">
     <div class="day-header">Ср</div>
-    <div class="lesson-card pz" data-start="590" data-end="680">
-      <div class="lesson-time">09:50–11:20 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="580" data-end="640">
+      <div class="lesson-time">09:40–10:40 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">История России</div>
       <div class="lesson-meta"><span class="lesson-room">302В</span><span class="lesson-teacher">Манаев А.Ю.</span></div>
     </div>
-    <div class="lesson-card pz" data-subgroup="1" data-start="690" data-end="780">
-      <div class="lesson-time">11:30–13:00 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-subgroup="1" data-start="650" data-end="710">
+      <div class="lesson-time">10:50–11:50 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Иностранный язык (п/гр 1)</div>
       <div class="lesson-meta"><span class="lesson-room">500Б</span><span class="lesson-teacher">Шестакова Е.С.</span></div>
     </div>
-    <div class="lesson-card pz" data-start="800" data-end="890">
-      <div class="lesson-time">13:20–14:50 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="720" data-end="780">
+      <div class="lesson-time">12:00–13:00 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Высшая математика</div>
       <div class="lesson-meta"><span class="lesson-room">211А</span><span class="lesson-teacher">Смирнова С.И.</span></div>
     </div>
   </div>
   <div class="day-column" data-d="3">
     <div class="day-header">Чт</div>
-    <div class="lesson-card pz" data-start="590" data-end="680">
-      <div class="lesson-time">09:50–11:20 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="580" data-end="640">
+      <div class="lesson-time">09:40–10:40 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Физическая культура</div>
       <div class="lesson-meta"><span class="lesson-room">спортзал</span><span class="lesson-teacher">Ковальчук Е.С.</span></div>
     </div>
-    <div class="lesson-card pz" data-subgroup="1" data-start="690" data-end="780">
-      <div class="lesson-time">11:30–13:00 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-subgroup="1" data-start="650" data-end="710">
+      <div class="lesson-time">10:50–11:50 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Информатика и основы программирования (п/гр 1)</div>
       <div class="lesson-meta"><span class="lesson-room">119А</span><span class="lesson-teacher">ас.Абдурахманова Ф.Э.</span></div>
     </div>
-    <div class="lesson-card pz" data-subgroup="2" data-start="800" data-end="890">
-      <div class="lesson-time">13:20–14:50 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-subgroup="2" data-start="720" data-end="780">
+      <div class="lesson-time">12:00–13:00 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Информатика и основы программирования (п/гр 2)</div>
       <div class="lesson-meta"><span class="lesson-room">119А</span><span class="lesson-teacher">ас.Абдурахманова Ф.Э.</span></div>
     </div>
   </div>
   <div class="day-column" data-d="4">
     <div class="day-header">Пт</div>
-    <div class="lesson-card pz" data-subgroup="1" data-start="690" data-end="780">
-      <div class="lesson-time">11:30–13:00 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-subgroup="1" data-start="650" data-end="710">
+      <div class="lesson-time">10:50–11:50 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Алгоритмизация и программирование (п/гр 1)</div>
       <div class="lesson-meta"><span class="lesson-room">8А</span><span class="lesson-teacher">Чабанов В.В.</span></div>
     </div>
-    <div class="lesson-card pz" data-subgroup="2" data-start="800" data-end="890">
-      <div class="lesson-time">13:20–14:50 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-subgroup="2" data-start="720" data-end="780">
+      <div class="lesson-time">12:00–13:00 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Алгоритмизация и программирование (п/гр 2)</div>
       <div class="lesson-meta"><span class="lesson-room">8А</span><span class="lesson-teacher">Чабанов В.В.</span></div>
     </div>
@@ -709,103 +709,103 @@ title: ФизТех | ПИ
 <div id="sched-261-b" class="schedule-block">
   <div class="day-column" data-d="0">
     <div class="day-header">Пн</div>
-    <div class="lesson-card lk" data-start="690" data-end="780">
-      <div class="lesson-time">11:30–13:00 <span class="lesson-type lk">ЛК</span></div>
+    <div class="lesson-card lk" data-start="650" data-end="710">
+      <div class="lesson-time">10:50–11:50 <span class="lesson-type lk">ЛК</span></div>
       <div class="lesson-name">История России</div>
       <div class="lesson-meta"><span class="lesson-room">323А</span><span class="lesson-teacher">Манаев А.Ю.</span></div>
     </div>
-    <div class="lesson-card lk" data-start="800" data-end="890">
-      <div class="lesson-time">13:20–14:50 <span class="lesson-type lk">ЛК</span></div>
+    <div class="lesson-card lk" data-start="720" data-end="780">
+      <div class="lesson-time">12:00–13:00 <span class="lesson-type lk">ЛК</span></div>
       <div class="lesson-name">Информатика и основы программирования</div>
       <div class="lesson-meta"><span class="lesson-room">323А</span><span class="lesson-teacher">Брецько М.В.</span></div>
     </div>
-    <div class="lesson-card lk cancelled" data-start="900" data-end="990" aria-label="Структуры и алгоритмы обработки данных — не проводится">
-      <div class="lesson-time">15:00–16:30 <span class="lesson-type lk">ЛК</span></div>
+    <div class="lesson-card lk cancelled" data-start="800" data-end="860" aria-label="Структуры и алгоритмы обработки данных — не проводится">
+      <div class="lesson-time">13:20–14:20 <span class="lesson-type lk">ЛК</span></div>
       <div class="lesson-name">Структуры и алгоритмы обработки данных</div>
       <div class="lesson-meta"><span class="lesson-room">323А</span><span class="lesson-teacher">Горская И.Ю.</span></div>
     </div>
-    <div class="lesson-card pz" data-subgroup="2" data-start="1000" data-end="1090">
-      <div class="lesson-time">16:40–18:10 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-subgroup="2" data-start="870" data-end="930">
+      <div class="lesson-time">14:30–15:30 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Иностранный язык (п/гр 2)</div>
       <div class="lesson-meta"><span class="lesson-room">531Б</span><span class="lesson-teacher">Мельниченко Т.В.</span></div>
     </div>
   </div>
   <div class="day-column" data-d="1">
     <div class="day-header">Вт</div>
-    <div class="lesson-card pz" data-start="480" data-end="570">
-      <div class="lesson-time">08:00–09:30 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="510" data-end="570">
+      <div class="lesson-time">08:30–09:30 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Проектная деятельность</div>
       <div class="lesson-meta"><span class="lesson-room">315А</span><span class="lesson-teacher">Нестеренко Н.А.</span></div>
     </div>
-    <div class="lesson-card lk" data-start="590" data-end="680">
-      <div class="lesson-time">09:50–11:20 <span class="lesson-type lk">ЛК</span></div>
+    <div class="lesson-card lk" data-start="580" data-end="640">
+      <div class="lesson-time">09:40–10:40 <span class="lesson-type lk">ЛК</span></div>
       <div class="lesson-name">Алгоритмизация и программирование</div>
       <div class="lesson-meta"><span class="lesson-room">302А</span><span class="lesson-teacher">Чабанов В.В.</span></div>
     </div>
-    <div class="lesson-card lk" data-start="690" data-end="780">
-      <div class="lesson-time">11:30–13:00 <span class="lesson-type lk">ЛК</span></div>
+    <div class="lesson-card lk" data-start="650" data-end="710">
+      <div class="lesson-time">10:50–11:50 <span class="lesson-type lk">ЛК</span></div>
       <div class="lesson-name">Высшая математика</div>
       <div class="lesson-meta"><span class="lesson-room">323А</span><span class="lesson-teacher">Смирнова С.И.</span></div>
     </div>
   </div>
   <div class="day-column" data-d="2">
     <div class="day-header">Ср</div>
-    <div class="lesson-card pz" data-start="480" data-end="570">
-      <div class="lesson-time">08:00–09:30 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="510" data-end="570">
+      <div class="lesson-time">08:30–09:30 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Высшая математика</div>
       <div class="lesson-meta"><span class="lesson-room">211А</span><span class="lesson-teacher">Смирнова С.И.</span></div>
     </div>
-    <div class="lesson-card pz" data-start="590" data-end="680">
-      <div class="lesson-time">09:50–11:20 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="580" data-end="640">
+      <div class="lesson-time">09:40–10:40 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">История России</div>
       <div class="lesson-meta"><span class="lesson-room">302В</span><span class="lesson-teacher">Манаев А.Ю.</span></div>
     </div>
-    <div class="lesson-card pz" data-subgroup="1" data-start="690" data-end="780">
-      <div class="lesson-time">11:30–13:00 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-subgroup="1" data-start="650" data-end="710">
+      <div class="lesson-time">10:50–11:50 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Иностранный язык (п/гр 1)</div>
       <div class="lesson-meta"><span class="lesson-room">500Б</span><span class="lesson-teacher">Шестакова Е.С.</span></div>
     </div>
   </div>
   <div class="day-column" data-d="3">
     <div class="day-header">Чт</div>
-    <div class="lesson-card pz" data-start="590" data-end="680">
-      <div class="lesson-time">09:50–11:20 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-start="580" data-end="640">
+      <div class="lesson-time">09:40–10:40 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Физическая культура</div>
       <div class="lesson-meta"><span class="lesson-room">спортзал</span><span class="lesson-teacher">Ковальчук Е.С.</span></div>
     </div>
-    <div class="lesson-card pz" data-subgroup="1" data-start="690" data-end="780">
-      <div class="lesson-time">11:30–13:00 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-subgroup="1" data-start="650" data-end="710">
+      <div class="lesson-time">10:50–11:50 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Информатика и основы программирования (п/гр 1)</div>
       <div class="lesson-meta"><span class="lesson-room">120А</span><span class="lesson-teacher">ас.Абдурахманова Ф.Э.</span></div>
     </div>
-    <div class="lesson-card pz" data-subgroup="2" data-start="800" data-end="890">
-      <div class="lesson-time">13:20–14:50 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-subgroup="2" data-start="720" data-end="780">
+      <div class="lesson-time">12:00–13:00 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Информатика и основы программирования (п/гр 2)</div>
       <div class="lesson-meta"><span class="lesson-room">120А</span><span class="lesson-teacher">ас.Абдурахманова Ф.Э.</span></div>
     </div>
   </div>
   <div class="day-column" data-d="4">
     <div class="day-header">Пт</div>
-    <div class="lesson-card pz" data-subgroup="1" data-start="690" data-end="780">
-      <div class="lesson-time">11:30–13:00 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-subgroup="1" data-start="650" data-end="710">
+      <div class="lesson-time">10:50–11:50 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Алгоритмизация и программирование (п/гр 1)</div>
       <div class="lesson-meta"><span class="lesson-room">8А</span><span class="lesson-teacher">Чабанов В.В.</span></div>
     </div>
-    <div class="lesson-card pz" data-subgroup="2" data-start="800" data-end="890">
-      <div class="lesson-time">13:20–14:50 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-subgroup="2" data-start="720" data-end="780">
+      <div class="lesson-time">12:00–13:00 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Алгоритмизация и программирование (п/гр 2)</div>
       <div class="lesson-meta"><span class="lesson-room">8А</span><span class="lesson-teacher">Чабанов В.В.</span></div>
     </div>
   </div>
   <div class="day-column" data-d="5">
     <div class="day-header">Сб</div>
-    <div class="lesson-card pz" data-subgroup="1" data-start="590" data-end="680">
-      <div class="lesson-time">09:50–11:20 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-subgroup="1" data-start="580" data-end="640">
+      <div class="lesson-time">09:40–10:40 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Структуры и алгоритмы обработки данных (п/гр 1)</div>
       <div class="lesson-meta"><span class="lesson-room">308А</span><span class="lesson-teacher">Горская И.Ю.</span></div>
     </div>
-    <div class="lesson-card pz" data-subgroup="2" data-start="690" data-end="780">
-      <div class="lesson-time">11:30–13:00 <span class="lesson-type pz">ПЗ</span></div>
+    <div class="lesson-card pz" data-subgroup="2" data-start="650" data-end="710">
+      <div class="lesson-time">10:50–11:50 <span class="lesson-type pz">ПЗ</span></div>
       <div class="lesson-name">Структуры и алгоритмы обработки данных (п/гр 2)</div>
       <div class="lesson-meta"><span class="lesson-room">308А</span><span class="lesson-teacher">Горская И.Ю.</span></div>
     </div>
