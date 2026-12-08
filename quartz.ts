@@ -1,7 +1,22 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
 import { FolderPage } from "@quartz-community/folder-page"
+import type { ExplorerOptions } from "@quartz-community/explorer"
 import type { SortFn } from "@quartz-community/types"
 import { byDateAndAlphabetical, isFolderPath } from "@quartz-community/utils"
+import { componentRegistry } from "./quartz/components/registry"
+
+// Keep the main study section above Moodle materials in the Explorer.
+const sortExplorer: NonNullable<ExplorerOptions["sortFn"]> = (first, second) => {
+  const firstIsHome = first.slugSegments?.length === 1 && first.slugSegment === "лекции"
+  const secondIsHome = second.slugSegments?.length === 1 && second.slugSegment === "лекции"
+  if (firstIsHome !== secondIsHome) return firstIsHome ? -1 : 1
+  if (first.isFolder !== second.isFolder) return first.isFolder ? -1 : 1
+  return (first.displayName ?? "").localeCompare(second.displayName ?? "", undefined, {
+    numeric: true,
+    sensitivity: "base",
+  })
+}
+componentRegistry.setOptionOverrides("@quartz-community/explorer", { sortFn: sortExplorer })
 
 const config = await loadQuartzConfig()
 
